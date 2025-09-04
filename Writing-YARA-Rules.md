@@ -1,0 +1,4 @@
+# Overview
+This page is going to go over how to create YARA rules, with a specific focus on rules to detect PE files towards the end. 
+## What is a YARA rule?
+YARA rules are logical expressions used to classify and identify malware samples by defining specific textual or binary malware detection patterns. A YARA rule is used to define and identify specific types of malware or suspicious files. A YARA rule is a crucial tool for cyber security experts in detecting and analyzing malware. Organizations also employ YARA rules into their security processes to match these patterns against files and processes. This allows them precise malware detection and categorization. YARA rules are structured around sets of strings, regular expressions, and condition logic. The YARA framework is a favorite for aiding in both digital forensic investigations and real-time threat detection. 
