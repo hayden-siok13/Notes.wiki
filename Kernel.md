@@ -1,0 +1,2 @@
+# What is a Kernel?
+A Kernel is a core part of an operating system. It acts as a bridge between software applications and the hardware of a computer. The Kernel manages system resources such as the CPU, memory, and devices. It does this to ensure everything works together smoothly and efficiently. Kernels handle tasks like running programs, accessing files, and connecting to devices like printers and keyboards. 
