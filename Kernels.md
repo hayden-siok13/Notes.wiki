@@ -29,5 +29,5 @@ Kernels are responsible for various critical functions that ensure smooth operat
 ## Kernel Major vs Minor
 
 
-## How Kernels Can be Exploited
+# How Kernels Can be Exploited
 
