@@ -4,7 +4,7 @@ This page will go over how to configure IP addresses on different operating syst
 ##  Windows
 
 
-## Linux
+## Kali Linux
 
 
 ## Ubuntu Linux
