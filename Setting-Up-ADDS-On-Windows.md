@@ -2,4 +2,7 @@
 This page is going to cover the steps of setting up and configuring ADDS on a windows 10 system.
 
 ## Installing Server Manager
-The first step to setting up ADDS on a windows system is to make sure that Windows Server Manager is installed on the system. 
+The first step to setting up ADDS on a windows system is to make sure that Windows Server Manager is installed on the system. Note that not all windows systems can run Server Manager. There are also special Windows distributions that are built to have and run server manager. Once Server Manager is installed on the windows system, ADDS will be installed and configured through it. Opening Windows Server Manager will show the landing page for the application. On this page it will show any configured servers, their statuses, and any errors or notifications pertaining to said server. TO start off Windows Server Manager will only be able to install and configure servers on the windows system running it. Once ADDS has been installed and that Windows system has been promoted to a domain controller. It can then be used to install servers and configure servers on other systems in the domain remotely. The requirements for this remote installations are that the systems the server is trying to be installed on is a part of the domain, reachable/accessible from the system running Server Manager, that the system running Server Manager has the ADDS server installed/configured, and that system has been promoted to be a domain controller. 
+
+## Installing Active Directory Domain Services (ADDS)
+Once in Server Manager in the top right there is an drop down menu. 
